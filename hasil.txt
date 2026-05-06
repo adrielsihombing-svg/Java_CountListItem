@@ -1,0 +1,140 @@
+==================== Hasil Laporan ==================
+
+Update last time at - [2026-05-07 00:27:16]
+
+Produk per Pelanggan:
+Sela => [novel(2),komik,majalah,pensil]
+Nanda => [tas(2),baju(2),celana,sepatu]
+Adriel => [monitor(2),keyboard,mouse(4x)]
+Raka => [kabel(2),adapter(2),powerbank]
+Mono => [kamera(2),tripod(2),mic(2x)]
+Joko => [laptop(2),charger,bag,mouse]
+Santi => [printer,paper(2),pen,ink]
+Wawan => [palu,paku(2),obeng,tang]
+Vina => [gelas,piring(2x),sendok,garpu]
+Hana => [cpu(2),monitor,gpu,ram,psu]
+Gita => [book(2),pen,pencil,eraser,ruler]
+Fandi => [laptop,mouse,keyboard,headset]
+rian => [laptop,book,pen,pencil]
+Zizi => [parfum(2),bedak(2),lipstik]
+Lina => [tablet(2),stylus,pen,case]
+Indra => [mouse(3x),keyboard]
+budi => [laptop(2),mouse,book,cpu,pen,pencil]
+Putri => [skincare(2),makeup(2x),cermin]
+Tono => [ban(2),oli(2),busi,obeng]
+Kiki => [keyboard(2),mouse(2x),monitor,laptop]
+
+Semua Produk Unik:
+monitor
+keyboard
+mouse
+tas
+baju
+celana
+sepatu
+novel
+komik
+majalah
+pensil
+kabel
+adapter
+powerbank
+kamera
+tripod
+mic
+printer
+paper
+pen
+ink
+laptop
+charger
+bag
+palu
+paku
+obeng
+tang
+book
+pencil
+eraser
+ruler
+cpu
+gpu
+ram
+psu
+gelas
+piring
+sendok
+garpu
+headset
+tablet
+stylus
+case
+parfum
+bedak
+lipstik
+skincare
+makeup
+cermin
+ban
+oli
+busi
+
+Frekuensi Produk:
+makeup => 2
+sepatu => 1
+garpu => 1
+bag => 1
+stylus => 1
+ruler => 1
+laptop => 7
+palu => 1
+ban => 2
+mouse => 12
+tablet => 2
+parfum => 2
+pen => 5
+case => 1
+ram => 1
+adapter => 2
+tas => 2
+powerbank => 1
+printer => 1
+cpu => 3
+gpu => 1
+oli => 2
+paku => 2
+piring => 2
+charger => 1
+cermin => 1
+kamera => 2
+eraser => 1
+skincare => 2
+mic => 2
+book => 4
+busi => 1
+tripod => 2
+tang => 1
+psu => 1
+paper => 2
+gelas => 1
+keyboard => 5
+obeng => 2
+kabel => 2
+baju => 2
+sendok => 1
+headset => 1
+ink => 1
+monitor => 4
+pencil => 3
+majalah => 1
+lipstik => 1
+celana => 1
+komik => 1
+pensil => 1
+novel => 2
+bedak => 2
+
+Produk Terlaris:
+mouse
+
+====================================================
